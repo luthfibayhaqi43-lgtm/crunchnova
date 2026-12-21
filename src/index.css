@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #FAF8F5;
+    color: #1A1615;
+  }
+}
+
+/* Custom scrollbar and smooth transitions */
+* {
+  scroll-behavior: smooth;
+}
+
