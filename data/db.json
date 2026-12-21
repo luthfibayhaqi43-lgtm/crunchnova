@@ -1,0 +1,163 @@
+{
+  "users": [
+    {
+      "id": "usr-1",
+      "name": "Admin Crunchova",
+      "email": "admin@crunchovasnack.id",
+      "role": "admin"
+    },
+    {
+      "id": "usr-2",
+      "name": "Budi Santoso",
+      "email": "budi@gmail.com",
+      "role": "customer"
+    },
+    {
+      "id": "usr-3",
+      "name": "Siti Rahma",
+      "email": "siti@gmail.com",
+      "role": "customer"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "name": "Keripik Singkong Balado Mandailing",
+      "category": "Keripik Tradisional",
+      "price": 25000,
+      "weight": "150g",
+      "stock": 45,
+      "rating": 4.8,
+      "reviewsCount": 128,
+      "description": "Keripik singkong pilihan diiris tipis renyah dengan balutan bumbu balado basah cabai merah segar dan rempah rahasia Mandailing.",
+      "image": "/images/regenerated_image_1797748854320.jpg",
+      "badge": "Best Seller"
+    },
+    {
+      "id": "prod-2",
+      "name": "Makaroni Keju Pedas Daun Jeruk",
+      "category": "Makaroni & Pasta",
+      "price": 22000,
+      "weight": "120g",
+      "stock": 60,
+      "rating": 4.9,
+      "reviewsCount": 245,
+      "description": "Makaroni goreng mekar berbalut bubuk keju premium gurih dipadu serbuk daun jeruk purut segar yang aromatik.",
+      "image": "/images/regenerated_image_1797748861942.png",
+      "badge": "Favorit"
+    },
+    {
+      "id": "prod-3",
+      "name": "Kacang Garing Thailand Daun Jeruk",
+      "category": "Kacang & Biji-bijian",
+      "price": 28000,
+      "weight": "200g",
+      "stock": 30,
+      "rating": 4.7,
+      "reviewsCount": 94,
+      "description": "Kacang tanah pilihan berkulit ari renyah dibalut rempah gurih khas Thailand dengan aroma daun jeruk dan bawang putih.",
+      "image": "/images/regenerated_image_1797748867170.jpg",
+      "badge": "Baru"
+    },
+    {
+      "id": "prod-4",
+      "name": "Basreng Kering Super Pedas Daun Jeruk",
+      "category": "Basreng & Olahan",
+      "price": 24000,
+      "weight": "130g",
+      "stock": 50,
+      "rating": 4.9,
+      "reviewsCount": 310,
+      "description": "Baso ikan pilihan diiris tipis digoreng garing renyah dengan taburan cabai rawit merah bubuk murni dan daun jeruk.",
+      "image": "/images/regenerated_image_1797749435305.jpg",
+      "badge": "Terlaris"
+    },
+    {
+      "id": "prod-5",
+      "name": "Stick Kentang Keju Cheddar",
+      "category": "Stick & Pastry",
+      "price": 26000,
+      "weight": "150g",
+      "stock": 40,
+      "rating": 4.6,
+      "reviewsCount": 78,
+      "description": "Stick renyah berbahan adonan kentang asli dengan taburan keju cheddar leleh gurih dan taburan peterseli.",
+      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?q=80&w=800&auto=format&fit=crop",
+      "badge": "Limited"
+    },
+    {
+      "id": "prod-6",
+      "name": "Emping Melinjo Manis Pedas",
+      "category": "Emping & Kerupuk",
+      "price": 32000,
+      "weight": "150g",
+      "stock": 25,
+      "rating": 4.8,
+      "reviewsCount": 112,
+      "description": "Emping melinjo asli berkualitas tinggi dilapisi karamel gula aren organik dan sentuhan cabai merah.",
+      "image": "/images/regenerated_image_1797749442152.png",
+      "badge": "Artisan"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-6941",
+      "customerName": "Budi Santoso",
+      "whatsapp": "081234567891",
+      "address": "Jl. Sudirman No. 45, Bandar Lampung",
+      "items": [
+        {
+          "productId": "prod-2",
+          "name": "Makaroni Keju Pedas Daun Jeruk",
+          "price": 22000,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 27000,
+      "shippingCost": 5000,
+      "paymentMethod": "BCA Transfer (123-456-7890 a.n Crunchova Snack)",
+      "paymentProof": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=600&auto=format&fit=crop",
+      "status": "Menunggu Konfirmasi",
+      "createdAt": "2026-12-20T16:27:03.064Z"
+    },
+    {
+      "id": "ORD-9281",
+      "customerName": "Budi Santoso",
+      "whatsapp": "081234567891",
+      "address": "Jl. Sudirman No. 45, Bandar Lampung",
+      "items": [
+        {
+          "productId": "prod-1",
+          "name": "Keripik Singkong Balado Mandailing",
+          "price": 25000,
+          "quantity": 2
+        }
+      ],
+      "totalAmount": 55000,
+      "shippingCost": 5000,
+      "paymentMethod": "BCA Transfer",
+      "paymentProof": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=600&auto=format&fit=crop",
+      "status": "Selesai",
+      "createdAt": "2026-12-18T16:10:45.437Z"
+    }
+  ],
+  "customOrders": [
+    {
+      "id": "CUST-4412",
+      "customerName": "Siti Rahma",
+      "whatsapp": "085678901234",
+      "baseSnack": "Makaroni Kering",
+      "flavorLevel": "Level 4 (Pedas Banget)",
+      "toppings": [
+        "Keju Cheddar",
+        "Daun Jeruk Ekstra"
+      ],
+      "jarSize": "Jar 250ml (180g)",
+      "notes": "Untuk oleh-oleh keluarga di Jakarta, mohon dikemas rapi dengan bubblewrap.",
+      "referenceImage": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?q=80&w=600&auto=format&fit=crop",
+      "estimatedPrice": 38000,
+      "status": "Dikonfirmasi Admin",
+      "createdAt": "2026-12-19T16:10:45.438Z"
+    }
+  ]
+}
