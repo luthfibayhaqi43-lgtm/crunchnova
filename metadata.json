@@ -1,0 +1,7 @@
+{
+  "name": "Crunchova Snack — E-Commerce UMKM Prototype",
+  "description": "Prototype e-commerce UMKM camilan artisan dengan katalog, pemesanan custom, bukti pembayaran, alur admin, dan rekomendasi AI rasa camilan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
